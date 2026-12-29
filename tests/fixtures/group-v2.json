@@ -1,0 +1,29 @@
+{
+  "description": "Public roster-only fixture; no signing shares or transport private keys",
+  "config": {
+    "version": 2,
+    "id": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "chain": "eip155:11155111",
+    "epoch": 1,
+    "policy": {
+      "version": 2,
+      "threshold": 2,
+      "participants": 3
+    },
+    "members": [
+      {
+        "index": 0,
+        "publicKey": "04fa69fea3b866da9cfc852b4f6ec86abc53f83b13a0f0b55ba8423c0fae6155975bb07bee33626d279bffab2c121447cab66bca5a8818fcfce186ae8a368c384f"
+      },
+      {
+        "index": 1,
+        "publicKey": "04f84b65670607c59f73ebe35fe8a12bb991ddb8265a67e2c3dc053ca1ae7cb83587e3a1a807069b255c9644afae36354f6b26388d8ce6b5cc79440b13c49afe97"
+      },
+      {
+        "index": 2,
+        "publicKey": "04426e94ef9d749c502f493beb880b729801d63173131f166d17922479a5977903e45cf85b82095fdcb78e89dfb96bad7e2ab0bdce41be6e2e7c58ffe358190ea5"
+      }
+    ]
+  },
+  "fingerprint": "d617d39202f8ef5a9e8d51b5ec77a4de9b69e0961b950ba2c4244435cd628a6d"
+}

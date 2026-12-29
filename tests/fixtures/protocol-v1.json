@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "note": "Public synthetic policy fixtures only; not chain-valid funding instructions",
+  "vectors": [
+    {
+      "name": "fullon",
+      "intent": {
+        "version": 1,
+        "id": "1111111111111111111111111111111111111111111111111111111111111111",
+        "keyset": "2222222222222222222222222222222222222222222222222222222222222222",
+        "epoch": 1,
+        "chain": "18b4d5837d83a8f7203ea57cb7ab37b9cef59547ea307e70b1bf1103cb06043f",
+        "account": "tesla",
+        "origin": "https://example.test",
+        "kind": "fullon_transaction",
+        "expires": 1798557600,
+        "payload": {
+          "transaction": {
+            "expiration": "2026-12-29T15:20:00",
+            "ref_block_num": 1,
+            "ref_block_prefix": 2,
+            "max_net_usage_words": 0,
+            "max_cpu_usage_ms": 0,
+            "delay_sec": 0,
+            "context_free_actions": [],
+            "actions": [
+              {
+                "account": "flon.token",
+                "name": "transfer",
+                "authorization": [
+                  {
+                    "actor": "tesla",
+                    "permission": "active"
+                  }
+                ],
+                "data": {
+                  "from": "tesla",
+                  "to": "newton",
+                  "quantity": "0.0001 FLON",
+                  "memo": "MPC fixture only"
+                }
+              }
+            ],
+            "transaction_extensions": []
+          }
+        }
+      },
+      "canonical": "{\"account\":\"tesla\",\"chain\":\"18b4d5837d83a8f7203ea57cb7ab37b9cef59547ea307e70b1bf1103cb06043f\",\"epoch\":1,\"expires\":1798557600,\"id\":\"1111111111111111111111111111111111111111111111111111111111111111\",\"keyset\":\"2222222222222222222222222222222222222222222222222222222222222222\",\"kind\":\"fullon_transaction\",\"origin\":\"https://example.test\",\"payload\":{\"transaction\":{\"actions\":[{\"account\":\"flon.token\",\"authorization\":[{\"actor\":\"tesla\",\"permission\":\"active\"}],\"data\":{\"from\":\"tesla\",\"memo\":\"MPC fixture only\",\"quantity\":\"0.0001 FLON\",\"to\":\"newton\"},\"name\":\"transfer\"}],\"context_free_actions\":[],\"delay_sec\":0,\"expiration\":\"2026-12-29T15:20:00\",\"max_cpu_usage_ms\":0,\"max_net_usage_words\":0,\"ref_block_num\":1,\"ref_block_prefix\":2,\"transaction_extensions\":[]}},\"version\":1}",
+      "fingerprint": "e8a0b0685272d73d0c205d52ec926fdf94108b48e160d942432913271ddad663"
+    },
+    {
+      "name": "sepolia",
+      "intent": {
+        "version": 1,
+        "id": "3333333333333333333333333333333333333333333333333333333333333333",
+        "keyset": "2222222222222222222222222222222222222222222222222222222222222222",
+        "epoch": 1,
+        "chain": "eip155:11155111",
+        "account": "0x0000000000000000000000000000000000000001",
+        "origin": "https://example.test",
+        "kind": "evm_transaction",
+        "expires": 1798557600,
+        "payload": {
+          "transaction": {
+            "type": "0x2",
+            "chainId": "0xaa36a7",
+            "nonce": "0x0",
+            "to": "0x0000000000000000000000000000000000000002",
+            "value": "0x0",
+            "gas": "0x5208",
+            "maxPriorityFeePerGas": "0x3b9aca00",
+            "maxFeePerGas": "0x77359400",
+            "data": "0x",
+            "accessList": []
+          }
+        }
+      },
+      "canonical": "{\"account\":\"0x0000000000000000000000000000000000000001\",\"chain\":\"eip155:11155111\",\"epoch\":1,\"expires\":1798557600,\"id\":\"3333333333333333333333333333333333333333333333333333333333333333\",\"keyset\":\"2222222222222222222222222222222222222222222222222222222222222222\",\"kind\":\"evm_transaction\",\"origin\":\"https://example.test\",\"payload\":{\"transaction\":{\"accessList\":[],\"chainId\":\"0xaa36a7\",\"data\":\"0x\",\"gas\":\"0x5208\",\"maxFeePerGas\":\"0x77359400\",\"maxPriorityFeePerGas\":\"0x3b9aca00\",\"nonce\":\"0x0\",\"to\":\"0x0000000000000000000000000000000000000002\",\"type\":\"0x2\",\"value\":\"0x0\"}},\"version\":1}",
+      "fingerprint": "07abc4ee5e26389bc6dee696cf9a11aac6409d62ec281bbd1891455b682bafc1"
+    }
+  ]
+}

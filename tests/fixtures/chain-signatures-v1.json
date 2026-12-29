@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "note": "Public scalar 1, codec-only golden fixtures. No MPC share or production key. RPC and ABI are mocked.",
+  "publicKey": "0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+  "vectors": [
+    {
+      "name": "fullon",
+      "intent": {
+        "version": 1,
+        "id": "1111111111111111111111111111111111111111111111111111111111111111",
+        "keyset": "2222222222222222222222222222222222222222222222222222222222222222",
+        "epoch": 1,
+        "chain": "18b4d5837d83a8f7203ea57cb7ab37b9cef59547ea307e70b1bf1103cb06043f",
+        "account": "tesla",
+        "origin": "https://example.test",
+        "kind": "fullon_transaction",
+        "expires": 1798557600,
+        "payload": {
+          "transaction": {
+            "expiration": "2026-12-29T15:20:00",
+            "ref_block_num": 1,
+            "ref_block_prefix": 2,
+            "max_net_usage_words": 0,
+            "max_cpu_usage_ms": 0,
+            "delay_sec": 0,
+            "context_free_actions": [],
+            "actions": [
+              {
+                "account": "flon.token",
+                "name": "transfer",
+                "authorization": [
+                  {
+                    "actor": "tesla",
+                    "permission": "active"
+                  }
+                ],
+                "data": {
+                  "from": "tesla",
+                  "to": "newton",
+                  "quantity": "0.0001 FLON",
+                  "memo": "MPC fixture only"
+                }
+              }
+            ],
+            "transaction_extensions": []
+          }
+        }
+      },
+      "binargs": "000000000013b1ca000000004c9ab99a010000000000000004464c4f4e000000104d50432066697874757265206f6e6c79",
+      "preimage": "18b4d5837d83a8f7203ea57cb7ab37b9cef59547ea307e70b1bf1103cb06043fa0cf336b010002000000000000000100c054906630695c000000572d3ccdcd01000000000013b1ca00000000a8ed323231000000000013b1ca000000004c9ab99a010000000000000004464c4f4e000000104d50432066697874757265206f6e6c79000000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "sha256",
+      "result": {
+        "signature": "13d86716f54553f71be63cee44ef7ee97312860150bb8be4f9a08241c337296211fe14707666faeaf8a70cb5e21d6b69541b1d6d90d41b925ed5b28e4afe1a6c",
+        "recovery": 0,
+        "publicKey": "0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+        "digest": "ac8d0f8c9582dd99c543e44aa1d662104572107edda7dadcdecaf08745b8e4c4"
+      },
+      "envelope": {
+        "account": "tesla",
+        "broadcast": false,
+        "chainId": "18b4d5837d83a8f7203ea57cb7ab37b9cef59547ea307e70b1bf1103cb06043f",
+        "compression": 0,
+        "intent": "e8a0b0685272d73d0c205d52ec926fdf94108b48e160d942432913271ddad663",
+        "packed_context_free_data": "",
+        "packed_trx": "a0cf336b010002000000000000000100c054906630695c000000572d3ccdcd01000000000013b1ca00000000a8ed323231000000000013b1ca000000004c9ab99a010000000000000004464c4f4e000000104d50432066697874757265206f6e6c7900",
+        "result": {
+          "digest": "ac8d0f8c9582dd99c543e44aa1d662104572107edda7dadcdecaf08745b8e4c4",
+          "publicKey": "0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+          "recovery": 0,
+          "signature": "13d86716f54553f71be63cee44ef7ee97312860150bb8be4f9a08241c337296211fe14707666faeaf8a70cb5e21d6b69541b1d6d90d41b925ed5b28e4afe1a6c"
+        },
+        "signatures": [
+          "SIG_K1_JwrN3q3NWcEuJ6CeGtnULc5BbjLMgRvgHuAv5Wena3U1maXbFgG9zf282H31iUr9o9oiJDHX6ZwAqU7u5K9MMsPJMQydbG"
+        ],
+        "transactionId": "f7e885264f869a4dbc46a7cce9b7d360b633806619fb549f78a937053609e90b",
+        "version": 1
+      }
+    },
+    {
+      "name": "sepolia",
+      "intent": {
+        "version": 1,
+        "id": "3333333333333333333333333333333333333333333333333333333333333333",
+        "keyset": "2222222222222222222222222222222222222222222222222222222222222222",
+        "epoch": 1,
+        "chain": "eip155:11155111",
+        "account": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+        "origin": "https://example.test",
+        "kind": "evm_transaction",
+        "expires": 1798557600,
+        "payload": {
+          "transaction": {
+            "type": "0x2",
+            "chainId": "0xaa36a7",
+            "nonce": "0x0",
+            "to": "0x0000000000000000000000000000000000000002",
+            "value": "0x0",
+            "gas": "0x5208",
+            "maxPriorityFeePerGas": "0x3b9aca00",
+            "maxFeePerGas": "0x77359400",
+            "data": "0x",
+            "accessList": []
+          }
+        }
+      },
+      "preimage": "02ea83aa36a780843b9aca0084773594008252089400000000000000000000000000000000000000028080c0",
+      "hash": "keccak256",
+      "result": {
+        "signature": "3ef0c1eb6ef4891934d35e390d13280f6df405fd809dd3bb40c81c3f16488c9f207a17e7769ca6712cca810c3bc72db041e669a4500ffca7d7df951419001798",
+        "recovery": 1,
+        "publicKey": "0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+        "digest": "79e81a4c81410c48fe46eabd144f6ec7731533ce3702d872016e4e0c1061042a"
+      },
+      "envelope": {
+        "broadcast": false,
+        "intent": "cb1fbe1b17819af9eaa44fe64a36c20ec54475a21462201ea9be8b588108bb27",
+        "rawTransaction": "0x02f86d83aa36a780843b9aca0084773594008252089400000000000000000000000000000000000000028080c001a03ef0c1eb6ef4891934d35e390d13280f6df405fd809dd3bb40c81c3f16488c9fa0207a17e7769ca6712cca810c3bc72db041e669a4500ffca7d7df951419001798",
+        "result": {
+          "digest": "79e81a4c81410c48fe46eabd144f6ec7731533ce3702d872016e4e0c1061042a",
+          "publicKey": "0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+          "recovery": 1,
+          "signature": "3ef0c1eb6ef4891934d35e390d13280f6df405fd809dd3bb40c81c3f16488c9f207a17e7769ca6712cca810c3bc72db041e669a4500ffca7d7df951419001798"
+        },
+        "transactionId": "0xcc62b2c3f8d12a8af7f3d7865108704e9984530b5799bbca97882b7718b2abd8",
+        "version": 1
+      }
+    }
+  ]
+}
